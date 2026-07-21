@@ -1,0 +1,192 @@
+/* Traderie Auto Relist Plugin Styles */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 280px;
+  padding: 16px;
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: #eee;
+  overflow: hidden;
+}
+
+h2 {
+  margin: 0 0 12px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #c89b3c;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+.info {
+  background: rgba(22, 33, 62, 0.8);
+  border-left: 3px solid #c89b3c;
+  border-radius: 4px;
+  padding: 10px;
+  margin-bottom: 12px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12px;
+  color: #aaa;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+select {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 4px;
+  border: 1px solid #333;
+  background: rgba(22, 33, 62, 0.9);
+  color: #eee;
+  margin-bottom: 12px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+select:hover {
+  border-color: #c89b3c;
+  background: rgba(22, 33, 62, 1);
+}
+
+select:focus {
+  outline: none;
+  border-color: #c89b3c;
+  box-shadow: 0 0 0 2px rgba(200, 155, 60, 0.1);
+}
+
+button {
+  width: 100%;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+#checkBtn {
+  background: linear-gradient(135deg, #0f3460 0%, #0a2342 100%);
+  color: #eee;
+  border: 1px solid rgba(200, 155, 60, 0.2);
+}
+
+#checkBtn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #1a4a7a 0%, #0f3460 100%);
+  border-color: rgba(200, 155, 60, 0.5);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+#checkBtn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+#startBtn {
+  background: linear-gradient(135deg, #c89b3c 0%, #a67c2e 100%);
+  color: #1a1a2e;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(200, 155, 60, 0.3);
+}
+
+#startBtn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #e0b050 0%, #c89b3c 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(200, 155, 60, 0.4);
+}
+
+#startBtn:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(200, 155, 60, 0.3);
+}
+
+button:disabled {
+  background: #333;
+  color: #666;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+#status {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  text-align: center;
+  background: rgba(22, 33, 62, 0.8);
+  min-height: 24px;
+  line-height: 1.4;
+  border-left: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+#status.success {
+  color: #4caf50;
+  border-left-color: #4caf50;
+  background: rgba(76, 175, 80, 0.1);
+}
+
+#status.error {
+  color: #f44336;
+  border-left-color: #f44336;
+  background: rgba(244, 67, 54, 0.1);
+}
+
+#status.warning {
+  color: #ff9800;
+  border-left-color: #ff9800;
+  background: rgba(255, 152, 0, 0.1);
+}
+
+#status.info-text {
+  color: #64b5f6;
+  border-left-color: #64b5f6;
+}
+
+/* Animation */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+button:not(:disabled):active {
+  animation: pulse 0.3s ease;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(200, 155, 60, 0.3);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(200, 155, 60, 0.5);
+}
