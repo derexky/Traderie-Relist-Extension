@@ -1,6 +1,6 @@
 {
   "name": "traderie-relist-extension",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "自動點擊 Traderie 上的 Relist 按鈕，提高重新列表效率。",
   "main": "background.js",
   "scripts": {

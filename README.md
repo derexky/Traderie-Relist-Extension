@@ -15,7 +15,7 @@
 
 ### 方式一：載入 ZIP（推薦給一般使用者）
 
-1. 解壓縮收到的 `traderie-relist.zip`
+1. 下載最新版 [traderie-relist.zip](https://github.com/derexky/Traderie-Relist-Extension/releases/latest/download/traderie-relist.zip) 並解壓縮
 2. 打開 Chrome，前往 `chrome://extensions/`
 3. 啟用右上方「**開發者模式**」
 4. 點擊「**載入未封裝的項目**」，選擇解壓縮後的資料夾

@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Traderie Auto Relist",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "自動點擊 Traderie 上的 Relist 按鈕",
   "permissions": ["activeTab", "scripting", "tabs", "notifications"],
   "host_permissions": [
